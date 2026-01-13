@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.card {
+  width: 340px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #25D366;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.wa {
+  background: #25D366;
+  color: black;
+}
+
+.tt {
+  background: #000;
+  border: 1px solid white;
+  color: white;
+}
+
+.pay {
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  color: black;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.payment {
+  margin-top: 15px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 12px;
+  padding: 15px;
+  display: none;
+  animation: fade 0.3s ease-in-out;
+}
+
+.number {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 8px 0;
+  color: #ffcc33;
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(-5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
